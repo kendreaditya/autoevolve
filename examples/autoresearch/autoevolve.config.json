@@ -1,0 +1,12 @@
+{
+  "baseline_file": "train.py",
+  "eval_command": "python eval.py {program}",
+  "score_regex": "val_bpb:\\s+([0-9.]+)",
+  "score_direction": "minimize",
+  "num_islands": 3,
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6"
+  ],
+  "time_budget_seconds": 660
+}
